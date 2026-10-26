@@ -1,0 +1,2261 @@
+{
+    "Actors": [
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UBoxComponent",
+                    "Name": "Arena_Floor_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "BoxExtent": [
+                            14.600000381469727,
+                            10.600000381469727,
+                            0.25
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 5.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "Restitution": 1.0,
+                        "ShapeColor": [
+                            0.07500000298023224,
+                            0.2199999988079071,
+                            0.15000000596046448,
+                            1.0
+                        ],
+                        "Transform": {
+                            "Location": [
+                                31.149566650390625,
+                                0.0,
+                                -0.25
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                8.0,
+                                8.0,
+                                1.0
+                            ]
+                        },
+                        "WorldDynamic": 2,
+                        "WorldStatic": 2,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bDrawShape": false,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Arena_Floor_Visual_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.07500000298023224,
+                                    0.2199999988079071,
+                                    0.15000000596046448,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                29.200000762939453,
+                                21.200000762939453,
+                                0.5
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": true
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UBoxComponent",
+                    "Name": "Player_Dynamic_Box_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "BoxExtent": [
+                            1.9950000047683716,
+                            1.0829999446868896,
+                            0.49000000953674316
+                        ],
+                        "COF": 2.0,
+                        "GravityScale": 1.5,
+                        "Mass": 8.399999618530273,
+                        "MotionType": 2,
+                        "ObjectChannel": 1,
+                        "Restitution": 0.1850000023841858,
+                        "ShapeColor": [
+                            1.0,
+                            0.4300000071525574,
+                            0.11999999731779099,
+                            1.0
+                        ],
+                        "Transform": {
+                            "Location": [
+                                -6.0,
+                                0.0,
+                                1.049757480621338
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                2.0,
+                                2.0,
+                                2.0
+                            ]
+                        },
+                        "WorldDynamic": 2,
+                        "WorldStatic": 2,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bDrawShape": true,
+                        "bEnableGravity": true,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Player_Dynamic_Box_Visual_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [],
+                        "Restitution": 1.0,
+                        "StaticMesh": "ParticleQuad",
+                        "Transform": {
+                            "Location": [
+                                0.07000000029802322,
+                                -0.10000000149011612,
+                                -0.5
+                            ],
+                            "Rotation": [
+                                0.0,
+                                180.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Vehicle_Wheel_FrontLeft_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Models/Cars/ghini_wheel_front_left.obj",
+                        "Transform": {
+                            "Location": [
+                                1.602839469909668,
+                                -0.8936284780502319,
+                                -0.10384099930524826
+                            ],
+                            "Rotation": [
+                                0.0,
+                                180.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Vehicle_Wheel_FrontRight_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Models/Cars/ghini_wheel_front_right.obj",
+                        "Transform": {
+                            "Location": [
+                                1.602839469909668,
+                                0.6936284899711609,
+                                -0.10384099930524826
+                            ],
+                            "Rotation": [
+                                0.0,
+                                180.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Vehicle_Wheel_RearLeft_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Models/Cars/ghini_wheel_rear_left.obj",
+                        "Transform": {
+                            "Location": [
+                                -1.2717504501342773,
+                                -0.8980425000190735,
+                                -0.10384099930524826
+                            ],
+                            "Rotation": [
+                                0.0,
+                                180.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Vehicle_Wheel_RearRight_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Models/Cars/ghini_wheel_rear_right.obj",
+                        "Transform": {
+                            "Location": [
+                                -1.2717504501342773,
+                                0.6980425119400024,
+                                -0.10384099930524826
+                            ],
+                            "Rotation": [
+                                0.0,
+                                180.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UAccelerationInputComponent",
+                    "Name": "WASD_AccelerationInput_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "AccelerationRate": 60.0,
+                        "BoostMultiplier": 2.0,
+                        "GroundGrip": 10.0,
+                        "JumpSpeed": 13.0,
+                        "SteeringRate": 120.0,
+                        "SteeringSpeedScale": 100.0,
+                        "bAutoActivate": true
+                    }
+                },
+                {
+                    "Class": "UVehicleFollowCameraComponent",
+                    "Name": "Vehicle_FollowCamera_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "BoostFOV": 75.0,
+                        "CameraOffset": [
+                            -20.0,
+                            0.0,
+                            8.0
+                        ],
+                        "FOVFollowSpeed": 6.0,
+                        "LookAtOffset": [
+                            1.5,
+                            0.0,
+                            0.800000011920929
+                        ],
+                        "NormalFOV": 60.0,
+                        "PositionFollowSpeed": 12.0,
+                        "RotationFollowSpeed": 6.0,
+                        "bAutoActivate": true
+                    }
+                },
+                {
+                    "Class": "UVehicleWheelAnimationComponent",
+                    "Name": "Vehicle_WheelAnimation_0",
+                    "Properties": {
+                        "MaxSteerAngle": 25.0,
+                        "SteeringFollowSpeed": 12.0,
+                        "bAutoActivate": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": true
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UBoxComponent",
+                    "Name": "Arena_FrontWall_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "BoxExtent": [
+                            0.30000001192092896,
+                            12.600000381469727,
+                            4.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "Restitution": 1.0,
+                        "ShapeColor": [
+                            0.18000000715255737,
+                            0.3199999928474426,
+                            0.41999998688697815,
+                            1.0
+                        ],
+                        "Transform": {
+                            "Location": [
+                                143.93359375,
+                                -5.435265064239502,
+                                7.11760950088501
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                7.400000095367432,
+                                10.0
+                            ]
+                        },
+                        "WorldDynamic": 2,
+                        "WorldStatic": 2,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bDrawShape": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Arena_FrontWall_Visual_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.18000000715255737,
+                                    0.3199999928474426,
+                                    0.41999998688697815,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                0.6000000238418579,
+                                21.200000762939453,
+                                1.7999999523162842
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": false
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": true
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UBoxComponent",
+                    "Name": "Arena_BackWall_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "BoxExtent": [
+                            0.30000001192092896,
+                            21.299999237060547,
+                            0.8999999761581421
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "Restitution": 1.0,
+                        "ShapeColor": [
+                            0.18000000715255737,
+                            0.3199999928474426,
+                            0.41999998688697815,
+                            1.0
+                        ],
+                        "Transform": {
+                            "Location": [
+                                -80.23426818847656,
+                                0.0,
+                                0.3009772300720215
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                5.5,
+                                41.099998474121094
+                            ]
+                        },
+                        "WorldDynamic": 2,
+                        "WorldStatic": 2,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bDrawShape": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Arena_BackWall_Visual_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.18000000715255737,
+                                    0.3199999928474426,
+                                    0.41999998688697815,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                0.6000000238418579,
+                                24.100000381469727,
+                                0.20000000298023224
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": false
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": true
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UBoxComponent",
+                    "Name": "Arena_LeftWall_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "BoxExtent": [
+                            20.600000381469727,
+                            0.30000001192092896,
+                            1.7000000476837158
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "Restitution": 1.0,
+                        "ShapeColor": [
+                            0.18000000715255737,
+                            0.3199999928474426,
+                            0.41999998688697815,
+                            1.0
+                        ],
+                        "Transform": {
+                            "Location": [
+                                28.37889862060547,
+                                -77.18109130859375,
+                                8.870353698730469
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                8.0,
+                                1.0,
+                                19.899999618530273
+                            ]
+                        },
+                        "WorldDynamic": 2,
+                        "WorldStatic": 2,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bDrawShape": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Arena_LeftWall_Visual_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.18000000715255737,
+                                    0.3199999928474426,
+                                    0.41999998688697815,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                28.0,
+                                0.6000000238418579,
+                                1.7999999523162842
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": false
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": true
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UBoxComponent",
+                    "Name": "Arena_RightWall_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "BoxExtent": [
+                            14.0,
+                            0.30000001192092896,
+                            3.299999952316284
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "Restitution": 1.0,
+                        "ShapeColor": [
+                            0.18000000715255737,
+                            0.3199999928474426,
+                            0.41999998688697815,
+                            1.0
+                        ],
+                        "Transform": {
+                            "Location": [
+                                30.08742904663086,
+                                75.23452758789063,
+                                7.276611804962158
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                9.699999809265137,
+                                1.0,
+                                10.0
+                            ]
+                        },
+                        "WorldDynamic": 2,
+                        "WorldStatic": 2,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bDrawShape": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Arena_RightWall_Visual_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.18000000715255737,
+                                    0.3199999928474426,
+                                    0.41999998688697815,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                28.0,
+                                0.6000000238418579,
+                                1.7999999523162842
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": false
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": true
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "USphereComponent",
+                    "Name": "Arena_Dynamic_Ball_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.5,
+                        "GravityScale": 3.0,
+                        "Mass": 1.0,
+                        "MotionType": 2,
+                        "ObjectChannel": 1,
+                        "Restitution": 0.800000011920929,
+                        "ShapeColor": [
+                            0.6499999761581421,
+                            0.8500000238418579,
+                            1.0,
+                            1.0
+                        ],
+                        "SphereRadius": 0.800000011920929,
+                        "Transform": {
+                            "Location": [
+                                4.596199035644531,
+                                0.0,
+                                4.422260284423828
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                5.0,
+                                5.0,
+                                5.0
+                            ]
+                        },
+                        "WorldDynamic": 2,
+                        "WorldStatic": 2,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bDrawShape": false,
+                        "bEnableGravity": true,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Arena_Dynamic_Ball_Visual_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.6499999761581421,
+                                    0.8500000238418579,
+                                    1.0,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Sphere",
+                        "Transform": {
+                            "Location": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                0.800000011920929,
+                                0.800000011920929,
+                                0.800000011920929
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": true
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Pitch_LeftLine_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.75,
+                                    0.8600000143051147,
+                                    0.800000011920929,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                0.0,
+                                -9.5,
+                                0.014999999664723873
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                27.0,
+                                0.05999999865889549,
+                                0.02500000037252903
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Pitch_RightLine_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.75,
+                                    0.8600000143051147,
+                                    0.800000011920929,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                0.0,
+                                9.5,
+                                0.014999999664723873
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                27.0,
+                                0.05999999865889549,
+                                0.02500000037252903
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Pitch_FrontLine_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.75,
+                                    0.8600000143051147,
+                                    0.800000011920929,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                13.5,
+                                0.0,
+                                0.014999999664723873
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                0.05999999865889549,
+                                19.0,
+                                0.02500000037252903
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Pitch_BackLine_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.75,
+                                    0.8600000143051147,
+                                    0.800000011920929,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                -13.5,
+                                0.0,
+                                0.014999999664723873
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                0.05999999865889549,
+                                19.0,
+                                0.02500000037252903
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Pitch_CenterLine_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.75,
+                                    0.8600000143051147,
+                                    0.800000011920929,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                0.0,
+                                0.0,
+                                0.014999999664723873
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                0.05999999865889549,
+                                19.0,
+                                0.02500000037252903
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Pitch_Tick_-10_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.75,
+                                    0.8600000143051147,
+                                    0.800000011920929,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                -10.0,
+                                0.0,
+                                0.014999999664723873
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                0.05000000074505806,
+                                0.699999988079071,
+                                0.02500000037252903
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Pitch_Tick_-5_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.75,
+                                    0.8600000143051147,
+                                    0.800000011920929,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                -5.0,
+                                0.0,
+                                0.014999999664723873
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                0.05000000074505806,
+                                0.699999988079071,
+                                0.02500000037252903
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Pitch_Tick_5_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.75,
+                                    0.8600000143051147,
+                                    0.800000011920929,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                5.0,
+                                0.0,
+                                0.014999999664723873
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                0.05000000074505806,
+                                0.699999988079071,
+                                0.02500000037252903
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UStaticMeshComponent",
+                    "Name": "Pitch_Tick_10_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "OverrideMaterials": [
+                            {
+                                "Base": "DefaultMaterial",
+                                "BaseColor": [
+                                    0.75,
+                                    0.8600000143051147,
+                                    0.800000011920929,
+                                    1.0
+                                ],
+                                "PSOType": 0,
+                                "SamplerState": "LinearClamp",
+                                "Shininess": 24.0,
+                                "SpecularColor": [
+                                    0.11999999731779099,
+                                    0.11999999731779099,
+                                    0.11999999731779099
+                                ],
+                                "Textures": [
+                                    "WhiteTexture"
+                                ],
+                                "UVScrollSpeed": [
+                                    0.0,
+                                    0.0
+                                ]
+                            }
+                        ],
+                        "Restitution": 1.0,
+                        "StaticMesh": "Cube",
+                        "Transform": {
+                            "Location": [
+                                10.0,
+                                0.0,
+                                0.014999999664723873
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                0.05000000074505806,
+                                0.699999988079071,
+                                0.02500000037252903
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": true,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UTextRenderComponent",
+                    "Name": "Title_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "Font": "Assets/Fonts/CookieRun.json",
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "Restitution": 1.0,
+                        "Text": "ACCELERATION ARENA | WASD + BALL",
+                        "TextSize": 0.6499999761581421,
+                        "Transform": {
+                            "Location": [
+                                12.0,
+                                0.0,
+                                4.300000190734863
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": false,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": false,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UTextRenderComponent",
+                    "Name": "Controls_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "Font": "Assets/Fonts/CookieRun.json",
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "Restitution": 1.0,
+                        "Text": "W/S: drive | A/D: steer | Shift: boost | Ctrl: jump",
+                        "TextSize": 0.3400000035762787,
+                        "Transform": {
+                            "Location": [
+                                12.0,
+                                0.0,
+                                3.299999952316284
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": false,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": false,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UTextRenderComponent",
+                    "Name": "PlayerHint_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "Font": "Assets/Fonts/CookieRun.json",
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "Restitution": 1.0,
+                        "Text": "ORANGE: player | BLUE: ball | push, collide, rebound",
+                        "TextSize": 0.3400000035762787,
+                        "Transform": {
+                            "Location": [
+                                -12.0,
+                                0.0,
+                                2.5999999046325684
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": false,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": false,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UTextRenderComponent",
+                    "Name": "PositiveAxis_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "Font": "Assets/Fonts/CookieRun.json",
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "Restitution": 1.0,
+                        "Text": "+X / W",
+                        "TextSize": 0.3799999952316284,
+                        "Transform": {
+                            "Location": [
+                                10.0,
+                                0.0,
+                                0.20000000298023224
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": false,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": false,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UTextRenderComponent",
+                    "Name": "NegativeAxis_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Acceleration": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "COF": 0.20000000298023224,
+                        "Font": "Assets/Fonts/CookieRun.json",
+                        "GravityScale": 1.0,
+                        "Mass": 1.0,
+                        "MotionType": 0,
+                        "ObjectChannel": 0,
+                        "Restitution": 1.0,
+                        "Text": "-X / S",
+                        "TextSize": 0.3799999952316284,
+                        "Transform": {
+                            "Location": [
+                                -10.0,
+                                0.0,
+                                0.20000000298023224
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "WorldDynamic": 0,
+                        "WorldStatic": 0,
+                        "bAutoActivate": true,
+                        "bBackfaceDepth": false,
+                        "bCastShadow": false,
+                        "bEnableGravity": false,
+                        "bHiddenInGame": false,
+                        "bReceiveShadow": false,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UAmbientLightComponent",
+                    "Name": "Sandbox_Ambient_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Intensity": 0.3199999928474426,
+                        "LightColor": [
+                            0.8799999952316284,
+                            0.9300000071525574,
+                            1.0
+                        ],
+                        "ShadowBias": 0.5,
+                        "ShadowMapResolution": 512,
+                        "ShadowSlopeBias": 0.5,
+                        "ShadowSourceRadius": 0.11999999731779099,
+                        "Transform": {
+                            "Location": [
+                                14.0,
+                                0.0,
+                                18.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "bAutoActivate": true,
+                        "bEnabled": true,
+                        "bHiddenInGame": false,
+                        "bShowLightBounds": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "AActor",
+            "Components": [
+                {
+                    "Class": "UDirectionalLightComponent",
+                    "Name": "Sandbox_Sun_0_0_0_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "CascadeBlendRange": 3.0,
+                        "CascadeCount": 3,
+                        "CascadeExponential": 3,
+                        "Intensity": 1.600000023841858,
+                        "LightColor": [
+                            1.0,
+                            0.9599999785423279,
+                            0.8999999761581421
+                        ],
+                        "ShadowAngularDiameter": 2.0,
+                        "ShadowBias": 0.5,
+                        "ShadowMapResolution": 1024,
+                        "ShadowSlopeBias": 0.5,
+                        "ShadowSourceRadius": 0.11999999731779099,
+                        "Transform": {
+                            "Location": [
+                                14.0,
+                                0.0,
+                                18.0
+                            ],
+                            "Rotation": [
+                                55.0,
+                                -35.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "bAutoActivate": true,
+                        "bCascadeDebug": false,
+                        "bEnabled": true,
+                        "bHiddenInGame": false,
+                        "bShowLightBounds": true,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        },
+        {
+            "Class": "APawn",
+            "Components": [
+                {
+                    "Class": "USceneComponent",
+                    "Name": "RootComponent_0",
+                    "Properties": {
+                        "Transform": {
+                            "Location": [
+                                -15.0,
+                                0.0,
+                                5.189969539642334
+                            ],
+                            "Rotation": [
+                                19.40999984741211,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "bAutoActivate": true,
+                        "bHiddenInGame": false,
+                        "bVisible": true
+                    }
+                },
+                {
+                    "Class": "UCameraComponent",
+                    "Name": "AccelerationTest_ThirdPersonCamera_0_0_0_0_0_0_0",
+                    "Properties": {
+                        "Transform": {
+                            "Location": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Rotation": [
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "Scale": [
+                                1.0,
+                                1.0,
+                                1.0
+                            ]
+                        },
+                        "bAutoActivate": true,
+                        "bExternalInputManaged": true,
+                        "bHiddenInGame": false,
+                        "bVisible": true
+                    }
+                }
+            ],
+            "Properties": {
+                "bActorEnableCollision": false
+            }
+        }
+    ],
+    "Version": 2
+}

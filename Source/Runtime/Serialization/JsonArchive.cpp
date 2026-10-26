@@ -4,6 +4,9 @@
 #include "Engine/World.h"
 #include "Engine/Level.h"
 #include "Component/PrimitiveComponent.h"
+#include "Component/AccelerationInputComponent.h"
+#include "Component/VehicleFollowCameraComponent.h"
+#include "Component/VehicleWheelAnimationComponent.h"
 #include "Component/PointLightComponent.h"
 #include "GameFramework/Actor.h"
 #include "UObject/UObjectHash.h"
@@ -109,6 +112,11 @@ bool FJsonArchive::LoadWorld(UWorld* World, const FString& Path)
 {
 	if (!World)
 		return false;
+
+	// 씬에서 이름으로만 참조하는 입력 컴포넌트도 정적 라이브러리 링크에 포함한다.
+	UAccelerationInputComponent::StaticClass();
+	UVehicleFollowCameraComponent::StaticClass();
+	UVehicleWheelAnimationComponent::StaticClass();
 
 	if (!std::filesystem::exists(Path))
 	{

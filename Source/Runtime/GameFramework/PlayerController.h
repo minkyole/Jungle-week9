@@ -37,6 +37,11 @@ public:
 
 
     void InputKey(int32 Key, bool bDown);
+    bool IsInputKeyDown(EKeyCode Key) const
+    {
+        const int32 Index = static_cast<int32>(Key);
+        return Index >= 0 && Index < 256 && bKeyDown[Index];
+    }
     void InputAxis(EGameInputAxis AxisKey, float Delta);
     void ClearInputState();
 protected:
