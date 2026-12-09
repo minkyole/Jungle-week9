@@ -22,11 +22,11 @@
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 📜 | **Lua** | ScriptSystem, ScriptComponent, Hot Reload, 게임 API 바인딩, 드래그 앤 드롭 연결 |
-| 🎬 | **시퀀서 에디터** | ImSequencer 타임라인, 키 편집 · 보간 · 이징, 카메라 바인딩, Save/Load, Lua `PlaySequence` |
-| 🏎️ | **게임** | Screen UI 렌더러, 메인 메뉴 · HUD · 결과 화면, 골 판정, 오디오, 엔딩 시퀀스 |
+| 📜 | **Lua** | ScriptSystem, ScriptComponent, Hot Reload, 게⁠임 API 바⁠인⁠딩, 드⁠래⁠그 앤 드⁠롭 연⁠결 |
+| 🎬 | **시⁠퀀⁠서 에⁠디⁠터** | ImSequencer 타⁠임⁠라⁠인, 키 편⁠집 · 보⁠간 · 이⁠징, 카⁠메⁠라 바⁠인⁠딩, Save/Load, Lua `PlaySequence` |
+| 🏎️ | **게⁠임** | Screen UI 렌⁠더⁠러, 메⁠인 메⁠뉴 · HUD · 결⁠과 화⁠면, 골 판⁠정, 오⁠디⁠오, 엔⁠딩 시⁠퀀⁠스 |
 
 > 📂 **주요 파일:** `SequencerPanel.*`, `SequencerAdapter.*`, `ScriptSystem.cpp`, `ScriptComponent.*`
 
@@ -60,9 +60,9 @@ SlnGenerator.bat
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| minkyole, jwinnie97, hhj-ini, goyoungchun | 56개 (merge 제외) |
+| minkyole, jwinnie97, hhj-ini, goyoungchun | 56개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week9/releases/tag/v1.0)
 
