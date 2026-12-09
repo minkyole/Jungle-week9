@@ -37,15 +37,15 @@
 flowchart TD
     subgraph Lua
     A[PIE 시작] --> B[Lua VM 생성]
-    B --> C[ScriptComponent 로드]
-    C --> D[게임 API 바인딩 · Tick]
-    E[스크립트 파일 변경] --> F[Hot Reload]
+    B --> C[ScriptComponent<br/>로드]
+    C --> D[게임 API<br/>바인딩 · Tick]
+    E[스크립트 파일<br/>변경] --> F[Hot Reload]
     F --> C
     end
     subgraph Sequencer
-    G[트랙 · 키 편집] --> H[SequenceData 저장]
-    H --> I[SequencePlayer 재생]
-    I --> J[카메라 · 컴포넌트 바인딩]
+    G[트랙 · 키 편집] --> H[SequenceData<br/>저장]
+    H --> I[SequencePlayer<br/>재생]
+    I --> J[카메라 ·<br/>컴포넌트<br/>바인딩]
     end
     D -- PlaySequence --> I
 ```
