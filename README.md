@@ -34,7 +34,7 @@
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     subgraph Lua
     A[PIE 시작] --> B[Lua VM 생성]
     B --> C[ScriptComponent 로드]
